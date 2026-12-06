@@ -1,0 +1,1 @@
+The migration to TypeScript stopped at 62% two years ago, so now every file is bilingual and neither language trusts the other.
